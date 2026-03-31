@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="HackNova 2026 — The premier tech hackathon. Build with AI/ML, HealthTech & Web3. Join 2,000+ innovators and win from a $100K prize pool. Register Now!" />
+  <meta name="theme-color" content="#0a0a1a" />
+  <title>HackNova 2026 — Build the Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="HackNova Home">
+        <span class="logo-icon" aria-hidden="true">⬡</span>
+        <span class="logo-text">Hack<span class="accent">Nova</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+        aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#tracks" class="nav-link">Tracks</a></li>
+        <li><a href="#judges" class="nav-link">Judges</a></li>
+        <li><a href="#timeline" class="nav-link">Timeline</a></li>
+        <li><a href="#prizes" class="nav-link">Prizes</a></li>
+        <li><a href="#workshops" class="nav-link">Workshops</a></li>
+        <li><a href="#winners" class="nav-link">Winners</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#register" class="nav-cta btn btn-primary" id="nav-register-btn">Register Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="grid-overlay"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="particles" id="particles"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge" aria-label="Hackathon edition badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          April 18–20 &nbsp;·&nbsp; 48 Hours &nbsp;·&nbsp; Global &amp; In-Person
+        </div>
+        <h1 id="hero-title" class="hero-title">
+          <span class="title-line">Build the</span>
+          <span class="title-line gradient-text">Future.</span>
+          <span class="title-line">Now.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Join 2,000+ builders, designers, and innovators at HackNova 2026 — where breakthrough ideas become real
+          products in 48 hours.
+        </p>
+
+        <!-- Countdown -->
+        <div class="countdown-wrapper" aria-label="Countdown to registration deadline">
+          <p class="countdown-label">Registration closes in</p>
+          <div class="countdown" role="timer" aria-live="polite">
+            <div class="countdown-unit">
+              <span class="countdown-number" id="cd-days">00</span>
+              <span class="countdown-label-unit">Days</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span class="countdown-number" id="cd-hours">00</span>
+              <span class="countdown-label-unit">Hours</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span class="countdown-number" id="cd-mins">00</span>
+              <span class="countdown-label-unit">Mins</span>
+            </div>
+            <span class="countdown-sep" aria-hidden="true">:</span>
+            <div class="countdown-unit">
+              <span class="countdown-number" id="cd-secs">00</span>
+              <span class="countdown-label-unit">Secs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#register" class="btn btn-primary btn-lg" id="hero-register-btn">
+            <span>Register Now</span>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M3 9h12M9 3l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#about" class="btn btn-ghost btn-lg">Learn More</a>
+        </div>
+
+        <div class="hero-stats" aria-label="Event statistics">
+          <div class="stat">
+            <span class="stat-number">2K+</span>
+            <span class="stat-label">Participants</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number">$100K</span>
+            <span class="stat-label">In Prizes</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number">48H</span>
+            <span class="stat-label">Of Hacking</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-number">60+</span>
+            <span class="stat-label">Mentors</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Mission</span>
+          <h2 id="about-title" class="section-title">Why <span class="gradient-text">HackNova?</span></h2>
+          <p class="section-subtitle">We believe the best technology is born under pressure, with purpose, and in
+            community.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card glass-card reveal">
+            <div class="about-icon" aria-hidden="true">🚀</div>
+            <h3>Radical Innovation</h3>
+            <p>Push boundaries with access to cutting-edge APIs, cloud credits, and hardware kits curated from our
+              sponsor ecosystem.</p>
+          </article>
+          <article class="about-card glass-card reveal">
+            <div class="about-icon" aria-hidden="true">🤝</div>
+            <h3>Expert Mentorship</h3>
+            <p>60+ senior engineers and founders from top tech companies available 24/7 to guide your team through every
+              challenge.</p>
+          </article>
+          <article class="about-card glass-card reveal">
+            <div class="about-icon" aria-hidden="true">🌍</div>
+            <h3>Real-World Impact</h3>
+            <p>Projects are evaluated on real-world feasibility. Past winners have gone on to raise $50M+ in venture
+              funding.</p>
+          </article>
+          <article class="about-card glass-card reveal">
+            <div class="about-icon" aria-hidden="true">⚡</div>
+            <h3>48-Hour Sprint</h3>
+            <p>A structured two-day format with team formation events, workshops, and hack sessions — designed for
+              maximum output.</p>
+          </article>
+          <article class="about-card glass-card reveal">
+            <div class="about-icon" aria-hidden="true">🎓</div>
+            <h3>All Skill Levels</h3>
+            <p>Whether you're shipping your first project or your tenth startup, HackNova has a track, mentor, and prize
+              pool for you.</p>
+          </article>
+          <article class="about-card glass-card reveal">
+            <div class="about-icon" aria-hidden="true">🏆</div>
+            <h3>Massive Prizes</h3>
+            <p>Over $100,000 in cash, credits, and opportunities across specialized tracks, with distinct categories for
+              all levels.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRACKS ===== -->
+    <section id="tracks" class="tracks section" aria-labelledby="tracks-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Hack Categories</span>
+          <h2 id="tracks-title" class="section-title">Choose Your <span class="gradient-text">Track</span></h2>
+          <p class="section-subtitle">Pick a domain that ignites your curiosity. Each track comes with dedicated
+            mentors, sponsors, and prizes.</p>
+        </div>
+
+        <div class="tracks-grid">
+          <article class="track-card glass-card reveal" tabindex="0" aria-label="AI and Machine Learning track">
+            <div class="track-glow track-glow-ai" aria-hidden="true"></div>
+            <div class="track-icon" aria-hidden="true">🤖</div>
+            <div class="track-tag">Most Popular</div>
+            <h3 class="track-title">AI / ML</h3>
+            <p class="track-desc">Build intelligent systems, generative AI apps, predictive models, or autonomous agents
+              that solve real problems.</p>
+            <ul class="track-examples" aria-label="Example project ideas">
+              <li>LLM-powered assistants</li>
+              <li>Computer vision tools</li>
+              <li>Predictive analytics</li>
+            </ul>
+            <div class="track-prize">
+              <span class="prize-label">Track Prize</span>
+              <span class="prize-amount">$25,000</span>
+            </div>
+          </article>
+
+          <article class="track-card glass-card reveal" tabindex="0" aria-label="HealthTech track">
+            <div class="track-glow track-glow-health" aria-hidden="true"></div>
+            <div class="track-icon" aria-hidden="true">🏥</div>
+            <h3 class="track-title">HealthTech</h3>
+            <p class="track-desc">Reimagine healthcare delivery, diagnostics, mental wellness, or patient experience
+              through technology.</p>
+            <ul class="track-examples" aria-label="Example project ideas">
+              <li>Telehealth platforms</li>
+              <li>AI diagnostics</li>
+              <li>Wearable integrations</li>
+            </ul>
+            <div class="track-prize">
+              <span class="prize-label">Track Prize</span>
+              <span class="prize-amount">$20,000</span>
+            </div>
+          </article>
+
+          <article class="track-card glass-card reveal" tabindex="0" aria-label="Web3 and Blockchain track">
+            <div class="track-glow track-glow-web3" aria-hidden="true"></div>
+            <div class="track-icon" aria-hidden="true">⛓️</div>
+            <h3 class="track-title">Web3</h3>
+            <p class="track-desc">Decentralize the future with DeFi protocols, NFT utilities, DAOs, or next-gen
+              blockchain infrastructure.</p>
+            <ul class="track-examples" aria-label="Example project ideas">
+              <li>DeFi applications</li>
+              <li>NFT ecosystems</li>
+              <li>Smart contract tools</li>
+            </ul>
+            <div class="track-prize">
+              <span class="prize-label">Track Prize</span>
+              <span class="prize-amount">$20,000</span>
+            </div>
+          </article>
+
+          <article class="track-card glass-card reveal" tabindex="0" aria-label="ClimaTech and Sustainability track">
+            <div class="track-glow track-glow-clima" aria-hidden="true"></div>
+            <div class="track-icon" aria-hidden="true">🌱</div>
+            <h3 class="track-title">ClimaTech</h3>
+            <p class="track-desc">Engineer solutions for carbon tracking, renewable energy optimization, sustainable
+              agriculture, and green cities.</p>
+            <ul class="track-examples" aria-label="Example project ideas">
+              <li>Carbon footprint tools</li>
+              <li>Smart energy grids</li>
+              <li>Eco-commerce platforms</li>
+            </ul>
+            <div class="track-prize">
+              <span class="prize-label">Track Prize</span>
+              <span class="prize-amount">$15,000</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TIMELINE ===== -->
+    <section id="timeline" class="timeline-section section" aria-labelledby="timeline-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Event Schedule</span>
+          <h2 id="timeline-title" class="section-title">The <span class="gradient-text">Roadmap</span></h2>
+          <p class="section-subtitle">From registration to demo day — here's exactly how HackNova unfolds.</p>
+        </div>
+
+        <div class="timeline" role="list">
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-marker" aria-hidden="true">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">March 15 – April 14</div>
+              <h3 class="timeline-event">Registrations Open</h3>
+              <p>Applications live. Solo or team (2–5 members). Free to enter. Early bird swag for first 500
+                registrants.</p>
+              <span class="timeline-status status-done">Now Open</span>
+            </div>
+          </div>
+
+          <div class="timeline-item timeline-item-right reveal" role="listitem">
+            <div class="timeline-marker" aria-hidden="true">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">April 14</div>
+              <h3 class="timeline-event">Registration Deadline</h3>
+              <p>Last day to register your team. Team formation support sessions available for solo participants.</p>
+              <span class="timeline-status status-upcoming">Upcoming</span>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-marker" aria-hidden="true">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">April 17 · 6:00 PM</div>
+              <h3 class="timeline-event">Pre-Hack Orientation</h3>
+              <p>Meet your mentors, check out the venue, attend sponsor spotlight talks, and set up your dev
+                environment.</p>
+              <span class="timeline-status status-upcoming">Upcoming</span>
+            </div>
+          </div>
+
+          <div class="timeline-item timeline-item-right reveal" role="listitem">
+            <div class="timeline-marker" aria-hidden="true">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">April 18 · 9:00 AM</div>
+              <h3 class="timeline-event">🚀 Hacking Begins</h3>
+              <p>The clock starts. Teams lock in their track, submit their initial idea, and begin building. 48 hours on
+                the clock.</p>
+              <span class="timeline-status status-main">Main Event</span>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-marker" aria-hidden="true">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">April 18–19 · Overnight</div>
+              <h3 class="timeline-event">Midnight Workshops</h3>
+              <p>Late-night technical workshops on LLM APIs, smart contracts, rapid design sprints, and pitch crafting.
+              </p>
+              <span class="timeline-status status-main">Main Event</span>
+            </div>
+          </div>
+
+          <div class="timeline-item timeline-item-right reveal" role="listitem">
+            <div class="timeline-marker" aria-hidden="true">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">April 20 · 9:00 AM</div>
+              <h3 class="timeline-event">Submission Deadline</h3>
+              <p>All projects submitted on DevPost. Code freeze. Prepare your 3-minute pitch demo for judges.</p>
+              <span class="timeline-status status-main">Main Event</span>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal" role="listitem">
+            <div class="timeline-marker" aria-hidden="true">
+              <div class="marker-dot"></div>
+              <div class="marker-line"></div>
+            </div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-date">April 20 · 2:00 PM</div>
+              <h3 class="timeline-event">🏆 Demo Day &amp; Awards</h3>
+              <p>Top 20 teams present live to a judging panel of VCs, tech leads, and domain experts. Prizes awarded.
+              </p>
+              <span class="timeline-status status-finale">Grand Finale</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRIZES ===== -->
+    <section id="prizes" class="prizes-section section" aria-labelledby="prizes-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Rewards</span>
+          <h2 id="prizes-title" class="section-title">Win <span class="gradient-text">Big</span></h2>
+          <p class="section-subtitle">$100,000+ in prizes, cloud credits, and exclusive opportunities await the best
+            teams.</p>
+        </div>
+
+        <div class="prizes-grid">
+          <!-- Runner-up -->
+          <article class="prize-card glass-card reveal" aria-label="Runner-up prize">
+            <div class="prize-rank rank-silver">
+              <span class="rank-icon" aria-hidden="true">🥈</span>
+              <span>Runner-up</span>
+            </div>
+            <div class="prize-amount-large">$20,000</div>
+            <ul class="prize-perks" aria-label="Runner-up perks">
+              <li>$20K cash prize</li>
+              <li>$10K cloud credits</li>
+              <li>VC investor intros</li>
+              <li>Partner accelerator consideration</li>
+              <li>HackNova swag bundle</li>
+            </ul>
+          </article>
+
+          <!-- Winner -->
+          <article class="prize-card prize-card-featured glass-card reveal" aria-label="Grand Prize Winner">
+            <div class="prize-glow" aria-hidden="true"></div>
+            <div class="prize-rank rank-gold">
+              <span class="rank-icon" aria-hidden="true">🏆</span>
+              <span>Grand Winner</span>
+            </div>
+            <div class="prize-badge-featured">Top Prize</div>
+            <div class="prize-amount-large prize-amount-featured">$50,000</div>
+            <ul class="prize-perks" aria-label="Grand winner perks">
+              <li>$50K cash prize</li>
+              <li>$25K cloud &amp; API credits</li>
+              <li>Pitch to 30+ top-tier VCs</li>
+              <li>3-month accelerator program</li>
+              <li>Media feature on TechCrunch</li>
+              <li>HackNova champion spotlight</li>
+            </ul>
+            <a href="#register" class="btn btn-primary" aria-label="Register to compete for grand prize">Compete for
+              This</a>
+          </article>
+
+          <!-- Best Beginner -->
+          <article class="prize-card glass-card reveal" aria-label="Best Beginner prize">
+            <div class="prize-rank rank-bronze">
+              <span class="rank-icon" aria-hidden="true">🌟</span>
+              <span>Best Beginner</span>
+            </div>
+            <div class="prize-amount-large">$10,000</div>
+            <ul class="prize-perks" aria-label="Best beginner perks">
+              <li>$10K cash prize for first-timers</li>
+              <li>$5K in learning platform credits</li>
+              <li>1-year mentorship program</li>
+              <li>Internship referrals</li>
+              <li>HackNova swag bundle</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="prizes-extras reveal">
+          <h3 class="extras-title">Also Competing For…</h3>
+          <div class="extras-grid">
+            <div class="extra-item glass-card">
+              <span class="extra-icon" aria-hidden="true">🎯</span>
+              <span>Track-Specific Prizes ($95K+)</span>
+            </div>
+            <div class="extra-item glass-card">
+              <span class="extra-icon" aria-hidden="true">🤝</span>
+              <span>Sponsor API Bounties ($15K)</span>
+            </div>
+            <div class="extra-item glass-card">
+              <span class="extra-icon" aria-hidden="true">✨</span>
+              <span>Best UI/UX Award ($5K)</span>
+            </div>
+            <div class="extra-item glass-card">
+              <span class="extra-icon" aria-hidden="true">💡</span>
+              <span>Most Innovative Idea ($5K)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SPONSORS ===== -->
+    <section id="sponsors" class="sponsors-section section" aria-labelledby="sponsors-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Sponsors</span>
+          <h2 id="sponsors-title" class="section-title">Backed by the <span class="gradient-text">Best</span></h2>
+        </div>
+        <div class="sponsors-marquee" aria-label="Sponsor logos marquee">
+          <div class="marquee-track" id="marquee-track">
+            <div class="sponsor-logo glass-card">GOOGLE</div>
+            <div class="sponsor-logo glass-card">OPENAI</div>
+            <div class="sponsor-logo glass-card">STRIPE</div>
+            <div class="sponsor-logo glass-card">VERCEL</div>
+            <div class="sponsor-logo glass-card">GITHUB</div>
+            <div class="sponsor-logo glass-card">AWS</div>
+            <div class="sponsor-logo glass-card">FIGMA</div>
+            <div class="sponsor-logo glass-card">NOTION</div>
+            <div class="sponsor-logo glass-card">GOOGLE</div>
+            <div class="sponsor-logo glass-card">OPENAI</div>
+            <div class="sponsor-logo glass-card">STRIPE</div>
+            <div class="sponsor-logo glass-card">VERCEL</div>
+            <div class="sponsor-logo glass-card">GITHUB</div>
+            <div class="sponsor-logo glass-card">AWS</div>
+            <div class="sponsor-logo glass-card">FIGMA</div>
+            <div class="sponsor-logo glass-card">NOTION</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== JUDGES ===== -->
+    <section id="judges" class="judges-section section" aria-labelledby="judges-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Expert Panel</span>
+          <h2 id="judges-title" class="section-title">Meet the <span class="gradient-text">Judges</span></h2>
+          <p class="section-subtitle">World-class engineers, founders, and investors who will evaluate your projects on
+            Demo Day.</p>
+        </div>
+
+        <div class="judges-grid">
+          <article class="judge-card glass-card reveal" aria-label="Judge Sara Chen">
+            <div class="judge-avatar" aria-hidden="true">
+              <div class="avatar-initials">SC</div>
+              <div class="avatar-ring"></div>
+            </div>
+            <div class="judge-info">
+              <h3 class="judge-name">Sara Chen</h3>
+              <p class="judge-role">VP Engineering, OpenAI</p>
+              <p class="judge-bio">10+ years building large-scale ML infrastructure. Led core teams behind GPT-4
+                deployment.</p>
+              <div class="judge-tags">
+                <span class="judge-tag">AI / ML</span>
+                <span class="judge-tag">Systems</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="judge-card glass-card reveal" aria-label="Judge Marcus Reid">
+            <div class="judge-avatar" aria-hidden="true">
+              <div class="avatar-initials" style="--av-clr: #06b6d4">MR</div>
+              <div class="avatar-ring" style="--ring-clr: rgba(6,182,212,0.4)"></div>
+            </div>
+            <div class="judge-info">
+              <h3 class="judge-name">Marcus Reid</h3>
+              <p class="judge-role">Partner, Andreessen Horowitz</p>
+              <p class="judge-bio">Invested in 40+ breakthrough startups across B2B SaaS, fintech, and developer tools.
+              </p>
+              <div class="judge-tags">
+                <span class="judge-tag">VC &amp; Startups</span>
+                <span class="judge-tag">FinTech</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="judge-card glass-card reveal" aria-label="Judge Dr. Priya Nair">
+            <div class="judge-avatar" aria-hidden="true">
+              <div class="avatar-initials" style="--av-clr: #ec4899">PN</div>
+              <div class="avatar-ring" style="--ring-clr: rgba(236,72,153,0.4)"></div>
+            </div>
+            <div class="judge-info">
+              <h3 class="judge-name">Dr. Priya Nair</h3>
+              <p class="judge-role">Chief Medical Officer, Flatiron Health</p>
+              <p class="judge-bio">Physician-scientist specializing in digital health, AI diagnostics, and oncology data
+                platforms.</p>
+              <div class="judge-tags">
+                <span class="judge-tag">HealthTech</span>
+                <span class="judge-tag">Clinical AI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="judge-card glass-card reveal" aria-label="Judge Alex Zhao">
+            <div class="judge-avatar" aria-hidden="true">
+              <div class="avatar-initials" style="--av-clr: #10b981">AZ</div>
+              <div class="avatar-ring" style="--ring-clr: rgba(16,185,129,0.4)"></div>
+            </div>
+            <div class="judge-info">
+              <h3 class="judge-name">Alex Zhao</h3>
+              <p class="judge-role">Co-Founder, Polygon Labs</p>
+              <p class="judge-bio">Ethereum core contributor. Pioneer in L2 scaling solutions and cross-chain
+                interoperability.</p>
+              <div class="judge-tags">
+                <span class="judge-tag">Web3</span>
+                <span class="judge-tag">Protocol Design</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="judge-card glass-card reveal" aria-label="Judge Keiko Yamamoto">
+            <div class="judge-avatar" aria-hidden="true">
+              <div class="avatar-initials" style="--av-clr: #f59e0b">KY</div>
+              <div class="avatar-ring" style="--ring-clr: rgba(245,158,11,0.4)"></div>
+            </div>
+            <div class="judge-info">
+              <h3 class="judge-name">Keiko Yamamoto</h3>
+              <p class="judge-role">Design Director, Figma</p>
+              <p class="judge-bio">Award-winning product designer behind Figma's component architecture and design
+                system teams.</p>
+              <div class="judge-tags">
+                <span class="judge-tag">UX / Design</span>
+                <span class="judge-tag">Product</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="judge-card glass-card reveal" aria-label="Judge David Okafor">
+            <div class="judge-avatar" aria-hidden="true">
+              <div class="avatar-initials" style="--av-clr: #8b5cf6">DO</div>
+              <div class="avatar-ring" style="--ring-clr: rgba(139,92,246,0.4)"></div>
+            </div>
+            <div class="judge-info">
+              <h3 class="judge-name">David Okafor</h3>
+              <p class="judge-role">CTO, Stripe</p>
+              <p class="judge-bio">Infrastructure architect scaling payment systems to billions of transactions.
+                Open-source advocate.</p>
+              <div class="judge-tags">
+                <span class="judge-tag">Infrastructure</span>
+                <span class="judge-tag">Open Source</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Mentors Banner -->
+        <div class="mentors-banner glass-card reveal">
+          <div class="mentors-banner-left">
+            <span class="mentors-count gradient-text">60+</span>
+            <div>
+              <h3>Expert Mentors</h3>
+              <p>Available 24/7 throughout the hackathon</p>
+            </div>
+          </div>
+          <div class="mentors-companies">
+            <span class="mentor-co">Google</span>
+            <span class="mentor-co">Meta</span>
+            <span class="mentor-co">Stripe</span>
+            <span class="mentor-co">Vercel</span>
+            <span class="mentor-co">GitHub</span>
+            <span class="mentor-co">+55 more</span>
+          </div>
+          <a href="#register" class="btn btn-ghost">Become a Mentor</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORKSHOPS ===== -->
+    <section id="workshops" class="workshops-section section" aria-labelledby="workshops-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Learn &amp; Level Up</span>
+          <h2 id="workshops-title" class="section-title">Live <span class="gradient-text">Workshops</span></h2>
+          <p class="section-subtitle">Hands-on technical sessions running throughout the hackathon to supercharge your
+            build.</p>
+        </div>
+
+        <div class="workshops-grid">
+          <article class="workshop-card glass-card reveal" aria-label="Workshop on building with LLMs">
+            <div class="workshop-meta">
+              <span class="workshop-time">Apr 18 · 11:00 AM</span>
+              <span class="workshop-badge ws-ai">AI / ML</span>
+            </div>
+            <div class="workshop-icon" aria-hidden="true">🧠</div>
+            <h3 class="workshop-title">Building Production Apps with LLMs</h3>
+            <p class="workshop-desc">RAG pipelines, prompt engineering, function calling, and deploying LLM-powered APIs
+              at scale.</p>
+            <div class="workshop-footer">
+              <span class="workshop-speaker">👤 Sam Altio, OpenAI Engineer</span>
+              <span class="workshop-duration">90 min</span>
+            </div>
+          </article>
+
+          <article class="workshop-card glass-card reveal" aria-label="Workshop on smart contract development">
+            <div class="workshop-meta">
+              <span class="workshop-time">Apr 18 · 2:00 PM</span>
+              <span class="workshop-badge ws-web3">Web3</span>
+            </div>
+            <div class="workshop-icon" aria-hidden="true">⛓️</div>
+            <h3 class="workshop-title">Smart Contracts in 90 Minutes</h3>
+            <p class="workshop-desc">Solidity crash course — write, test, and deploy your first smart contract with
+              Hardhat and Ethers.js.</p>
+            <div class="workshop-footer">
+              <span class="workshop-speaker">👤 Lena Kovacs, Ethereum Foundation</span>
+              <span class="workshop-duration">90 min</span>
+            </div>
+          </article>
+
+          <article class="workshop-card glass-card reveal" aria-label="Workshop on rapid UI design">
+            <div class="workshop-meta">
+              <span class="workshop-time">Apr 18 · 5:00 PM</span>
+              <span class="workshop-badge ws-design">Design</span>
+            </div>
+            <div class="workshop-icon" aria-hidden="true">🎨</div>
+            <h3 class="workshop-title">Ship a Stunning UI in Under 3 Hours</h3>
+            <p class="workshop-desc">Figma to code workflow, component systems, and rapid prototyping strategies used at
+              scale.</p>
+            <div class="workshop-footer">
+              <span class="workshop-speaker">👤 Keiko Yamamoto, Figma</span>
+              <span class="workshop-duration">60 min</span>
+            </div>
+          </article>
+
+          <article class="workshop-card glass-card reveal" aria-label="Workshop on AI for healthcare">
+            <div class="workshop-meta">
+              <span class="workshop-time">Apr 19 · 10:00 AM</span>
+              <span class="workshop-badge ws-health">HealthTech</span>
+            </div>
+            <div class="workshop-icon" aria-hidden="true">🩺</div>
+            <h3 class="workshop-title">AI in Healthcare: Regulations &amp; Reality</h3>
+            <p class="workshop-desc">FDA compliance, HIPAA, EHR data access, and how to build clinically meaningful
+              tools responsibly.</p>
+            <div class="workshop-footer">
+              <span class="workshop-speaker">👤 Dr. Priya Nair, Flatiron Health</span>
+              <span class="workshop-duration">75 min</span>
+            </div>
+          </article>
+
+          <article class="workshop-card glass-card reveal" aria-label="Workshop on pitching to investors">
+            <div class="workshop-meta">
+              <span class="workshop-time">Apr 19 · 2:00 PM</span>
+              <span class="workshop-badge ws-pitch">Pitch</span>
+            </div>
+            <div class="workshop-icon" aria-hidden="true">📊</div>
+            <h3 class="workshop-title">How to Pitch to a Roomful of VCs</h3>
+            <p class="workshop-desc">Deck structure, demo flow, Q&amp;A handling, and what investors actually look for
+              in 48-hour prototypes.</p>
+            <div class="workshop-footer">
+              <span class="workshop-speaker">👤 Marcus Reid, a16z</span>
+              <span class="workshop-duration">60 min</span>
+            </div>
+          </article>
+
+          <article class="workshop-card glass-card reveal" aria-label="Workshop on cloud deployment">
+            <div class="workshop-meta">
+              <span class="workshop-time">Apr 19 · 8:00 PM</span>
+              <span class="workshop-badge ws-infra">Infrastructure</span>
+            </div>
+            <div class="workshop-icon" aria-hidden="true">☁️</div>
+            <h3 class="workshop-title">Zero to Deployed in 30 Minutes</h3>
+            <p class="workshop-desc">CI/CD, Vercel, Railway, and AWS deployment strategies — get your hack live before
+              the deadline.</p>
+            <div class="workshop-footer">
+              <span class="workshop-speaker">👤 David Okafor, Stripe CTO</span>
+              <span class="workshop-duration">45 min</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PAST WINNERS / TESTIMONIALS ===== -->
+    <section id="winners" class="winners-section section" aria-labelledby="winners-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Alumni Success</span>
+          <h2 id="winners-title" class="section-title">Past <span class="gradient-text">Winners</span></h2>
+          <p class="section-subtitle">Projects from previous HackNova editions that went on to reshape their industries.
+          </p>
+        </div>
+
+        <!-- Winner spotlights -->
+        <div class="winners-grid">
+          <article class="winner-card glass-card reveal" aria-label="Winner: MediScan AI">
+            <div class="winner-year">HackNova '25</div>
+            <div class="winner-header">
+              <div class="winner-emoji" aria-hidden="true">🏥</div>
+              <div>
+                <h3 class="winner-name">MediScan AI</h3>
+                <p class="winner-track">HealthTech Track · Grand Winner</p>
+              </div>
+            </div>
+            <p class="winner-desc">Real-time AI radiology tool that detects pneumonia from chest X-rays with 94%
+              accuracy. Raised $12M Series A post-hackathon.</p>
+            <div class="winner-stats">
+              <div class="wstat">
+                <span class="wstat-num">$12M</span>
+                <span class="wstat-label">Raised</span>
+              </div>
+              <div class="wstat">
+                <span class="wstat-num">94%</span>
+                <span class="wstat-label">Accuracy</span>
+              </div>
+              <div class="wstat">
+                <span class="wstat-num">30K+</span>
+                <span class="wstat-label">Scans / mo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="winner-card glass-card reveal" aria-label="Winner: CarbonLedger">
+            <div class="winner-year">HackNova '24</div>
+            <div class="winner-header">
+              <div class="winner-emoji" aria-hidden="true">🌱</div>
+              <div>
+                <h3 class="winner-name">CarbonLedger</h3>
+                <p class="winner-track">ClimaTech Track · Grand Winner</p>
+              </div>
+            </div>
+            <p class="winner-desc">Blockchain-based carbon credit marketplace enabling SMEs to offset emissions
+              transparently. Now tracking 50K+ tonnes annually.</p>
+            <div class="winner-stats">
+              <div class="wstat">
+                <span class="wstat-num">$8M</span>
+                <span class="wstat-label">Raised</span>
+              </div>
+              <div class="wstat">
+                <span class="wstat-num">50K+</span>
+                <span class="wstat-label">Tonnes</span>
+              </div>
+              <div class="wstat">
+                <span class="wstat-num">120+</span>
+                <span class="wstat-label">Partners</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="winner-card glass-card reveal" aria-label="Winner: NeuralCommit">
+            <div class="winner-year">HackNova '23</div>
+            <div class="winner-header">
+              <div class="winner-emoji" aria-hidden="true">🤖</div>
+              <div>
+                <h3 class="winner-name">NeuralCommit</h3>
+                <p class="winner-track">AI / ML Track · Grand Winner</p>
+              </div>
+            </div>
+            <p class="winner-desc">AI code review assistant that auto-detects security vulnerabilities and suggests
+              fixes inline. Acquired for $35M in 2024.</p>
+            <div class="winner-stats">
+              <div class="wstat">
+                <span class="wstat-num">$35M</span>
+                <span class="wstat-label">Acquired</span>
+              </div>
+              <div class="wstat">
+                <span class="wstat-num">200K+</span>
+                <span class="wstat-label">Devs</span>
+              </div>
+              <div class="wstat">
+                <span class="wstat-num">4.9★</span>
+                <span class="wstat-label">Rating</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="testimonials-wrapper">
+          <h3 class="testimonials-title">What Participants Say</h3>
+          <div class="testimonials-grid">
+            <blockquote class="testimonial-card glass-card reveal">
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-text">"HackNova gave us the structure, mentorship, and momentum to turn a weekend
+                idea into a funded company. The judges were brutally helpful."</p>
+              <footer class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">JL</div>
+                <div>
+                  <strong>Jamie Liu</strong>
+                  <span>CEO, MediScan AI · HN'25 Winner</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card glass-card reveal">
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-text">"I registered solo, met my co-founder at the team mixer, and we shipped our
+                first product in 48 hours. HackNova is where companies are born."</p>
+              <footer class="testimonial-author">
+                <div class="author-avatar" style="--av-clr: #06b6d4" aria-hidden="true">RP</div>
+                <div>
+                  <strong>Raj Patel</strong>
+                  <span>CTO, CarbonLedger · HN'24 Winner</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card glass-card reveal">
+              <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-text">"The midnight workshops were a game-changer. Being able to ask a senior Stripe
+                engineer about API design at 2am? Incredible."</p>
+              <footer class="testimonial-author">
+                <div class="author-avatar" style="--av-clr: #10b981" aria-hidden="true">AK</div>
+                <div>
+                  <strong>Anika Kovacs</strong>
+                  <span>Software Engineer, Google · HN'23 Participant</span>
+                </div>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="faq-section section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Got Questions?</span>
+          <h2 id="faq-title" class="section-title">FAQ</h2>
+          <p class="section-subtitle">Everything you need to know before you register.</p>
+        </div>
+
+        <div class="faq-list" role="list">
+
+          <div class="faq-item glass-card reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">
+              <span>Who can participate in HackNova 2026?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+              <p>HackNova is open to everyone 18+! Students, working professionals, career changers, and indie makers
+                are all welcome. You can join as an individual or as a team of 2–5 people. We have beginner-friendly
+                tracks and resources for first-time hackers.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+              <span>Is there an entry fee?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-2" role="region" aria-labelledby="faq-btn-2">
+              <p>Completely free! There is zero cost to register or participate in HackNova 2026. We believe good ideas
+                shouldn't be gatekept by financial barriers. Food, workshops, and access to sponsor APIs are all
+                provided at no charge.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+              <span>Can I participate remotely?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-3" role="region" aria-labelledby="faq-btn-3">
+              <p>Yes! HackNova 2026 is a hybrid event. All workshops, mentor sessions, and submission portals are fully
+                online. In-person participants will be at our main venue plus satellite hubs across 5 cities. Remote
+                teams are judged equally.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+              <span>Do I need to have a team before registering?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-4" role="region" aria-labelledby="faq-btn-4">
+              <p>Not at all. You can register solo and join our team-formation Discord where we match participants by
+                skills and interests. We host a dedicated team mixer event the night before hacking begins. Teams of 2–5
+                are accepted.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+              <span>What tools, languages, and frameworks are allowed?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-5" role="region" aria-labelledby="faq-btn-5">
+              <p>Any tool, language, or framework is allowed — Python, Rust, TypeScript, Solidity, you name it.
+                Open-source libraries are permitted. AI coding assistants are allowed. Projects must be started fresh
+                during the hackathon (no pre-built codebases).</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card reveal" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6">
+              <span>How are projects judged?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer" id="faq-6" role="region" aria-labelledby="faq-btn-6">
+              <p>Projects are judged on four criteria: Innovation (25%), Technical Complexity (25%), Real-World Impact
+                (30%), and Presentation Quality (20%). Judges include senior engineers, VCs, and domain experts from our
+                sponsor network.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REGISTER CTA ===== -->
+    <section id="register" class="register-section section" aria-labelledby="register-title">
+      <div class="container">
+        <div class="register-card glass-card reveal">
+          <div class="register-glow" aria-hidden="true"></div>
+          <span class="section-tag">Join the Movement</span>
+          <h2 id="register-title" class="register-title">Ready to <span class="gradient-text">Hack?</span></h2>
+          <p class="register-subtitle">2,000+ innovators. $100K in prizes. 48 hours to change the world. Don't miss your
+            spot.</p>
+          <div class="register-actions">
+            <a href="#" class="btn btn-primary btn-xl" id="main-register-btn" aria-label="Register for HackNova 2026">
+              <span>Register for Free</span>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <p class="register-note">Free entry · No credit card required · Registration closes April 14</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo footer-logo" aria-label="HackNova Home">
+            <span class="logo-icon" aria-hidden="true">⬡</span>
+            <span class="logo-text">Hack<span class="accent">Nova</span></span>
+          </a>
+          <p class="footer-tagline">Building the future, one hackathon at a time.</p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" class="social-link" aria-label="Follow HackNova on Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.766l7.334-8.392L2.232 2.25h6.942l4.258 5.636 5.812-5.636zm-1.161 17.52h1.833L7.084 4.126H5.117l12.045 15.644z" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow HackNova on Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Join HackNova Discord">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.045.036.06a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Follow HackNova on LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <div class="footer-col">
+            <h4 class="footer-col-title">Event</h4>
+            <ul role="list">
+              <li><a href="#about">About</a></li>
+              <li><a href="#tracks">Tracks</a></li>
+              <li><a href="#judges">Judges</a></li>
+              <li><a href="#timeline">Timeline</a></li>
+              <li><a href="#prizes">Prizes</a></li>
+              <li><a href="#workshops">Workshops</a></li>
+              <li><a href="#winners">Past Winners</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Participate</h4>
+            <ul role="list">
+              <li><a href="#register">Register</a></li>
+              <li><a href="#">Volunteer</a></li>
+              <li><a href="#">Mentor</a></li>
+              <li><a href="#">Sponsor Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Resources</h4>
+            <ul role="list">
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#">Code of Conduct</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 HackNova. All rights reserved. Made with <span aria-label="love">❤️</span> by hackers, for hackers.
+        </p>
+        <p><a href="#">Code of Conduct</a> · <a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
